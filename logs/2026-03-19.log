@@ -1,0 +1,202 @@
+2026-03-19 16:06:01,477 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-19 16:06:01,478 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-19 16:06:01,480 - werkzeug - INFO -  * Restarting with stat
+2026-03-19 16:06:02,909 - werkzeug - WARNING -  * Debugger is active!
+2026-03-19 16:06:02,922 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-19 16:08:12,293 - app.utils.logger - INFO - 【创建学生】学号: 202408170107, 姓名: Luxdare
+2026-03-19 16:08:18,895 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 16:08:18,909 - app.utils.logger - INFO - 【创建成功】学号: 202408170107, 完整度: 1.0, 竞争力: 100.0
+2026-03-19 16:08:18,913 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 16:08:18] "POST /api/student/manual HTTP/1.1" 200 -
+2026-03-19 20:26:06,531 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-19 20:26:06,531 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-19 20:26:06,533 - werkzeug - INFO -  * Restarting with stat
+2026-03-19 20:26:08,089 - werkzeug - WARNING -  * Debugger is active!
+2026-03-19 20:26:08,103 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-19 20:26:14,684 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:26:14,686 - app.utils.logger - WARNING - 【上传失败】缺少文件字段
+2026-03-19 20:26:14,687 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:26:14] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-19 20:26:29,650 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:26:29,654 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:26:31,616 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:26:31,642 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:26:31,644 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:26:31] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:27:29,049 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:27:29,050 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:27:31,103 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:27:31,111 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:27:31,112 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:27:31] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:41:16,380 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:41:16,382 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:41:18,559 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:41:18,566 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:41:18,568 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:41:18] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:41:47,220 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:41:47,222 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:41:49,198 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:41:49,205 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:41:49,206 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:41:49] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:42:55,630 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:42:55,631 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:42:58,256 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:42:58,264 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:42:58,265 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:42:58] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:44:05,672 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:44:05,675 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:44:07,848 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:44:07,866 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:44:07,869 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:44:07] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:45:02,691 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:45:02,693 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:45:04,827 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:45:04,855 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:45:04,861 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:45:04] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:45:28,158 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:45:28,161 - app.utils.logger - INFO - 【文件上传】学号: , 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:45:28,162 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:45:28] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-19 20:46:00,655 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:46:00,664 - app.utils.logger - INFO - 【文件上传】学号: 2, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:46:03,429 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:46:03,450 - app.utils.logger - INFO - 【上传成功】学号: 2, 文件大小: 985 bytes
+2026-03-19 20:46:03,452 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:46:03] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:46:10,166 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:46:10,168 - app.utils.logger - INFO - 【文件上传】学号: 2, 姓名: lianglijian, 文件名: 分支限界法01背包问题.cpp
+2026-03-19 20:46:10,169 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:46:10] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-19 20:46:25,971 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:46:25,973 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:46:25] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-19 20:48:41,693 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:48:41,695 - app.utils.logger - WARNING - 【上传失败】缺少文件字段
+2026-03-19 20:48:41,697 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:48:41] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-19 20:48:41,714 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:48:41] "[33mPUT /api/student/ HTTP/1.1[0m" 404 -
+2026-03-19 20:48:41,744 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:48:41] "DELETE /api/student/202408170107 HTTP/1.1" 200 -
+2026-03-19 20:48:41,773 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting value: line 4 column 20 (char 59)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 4 column 20 (char 59)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 77, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting value: line 4 column 20 (char 59)
+2026-03-19 20:48:41,789 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:48:41] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-19 20:51:13,990 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:51:13,992 - app.utils.logger - WARNING - 【上传失败】缺少文件字段
+2026-03-19 20:51:13,993 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:51:13] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-19 20:51:14,012 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:51:14] "[33mPUT /api/student/ HTTP/1.1[0m" 404 -
+2026-03-19 20:51:14,030 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:51:14] "[33mDELETE /api/student/202408170107 HTTP/1.1[0m" 404 -
+2026-03-19 20:51:14,055 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Invalid control character at: line 4 column 40 (char 94)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 4 column 40 (char 94)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 77, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Invalid control character at: line 4 column 40 (char 94)
+2026-03-19 20:51:14,062 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:51:14] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-19 20:51:40,449 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-19 20:51:40,449 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-19 20:51:40,452 - werkzeug - INFO -  * Restarting with stat
+2026-03-19 20:51:41,946 - werkzeug - WARNING -  * Debugger is active!
+2026-03-19 20:51:41,959 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-19 20:55:15,493 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:55:15,494 - app.utils.logger - WARNING - 【上传失败】缺少文件字段
+2026-03-19 20:55:15,495 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:55:15] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-19 20:55:48,524 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:55:48,526 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:55:50,298 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:55:50,321 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:55:50,321 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:55:50] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:55:52,456 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:55:52,457 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:55:54,149 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:55:54,160 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:55:54,161 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:55:54] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:55:54,242 - app.utils.logger - INFO - 【查询学生】学号: 202408170107
+2026-03-19 20:55:54,243 - app.utils.logger - INFO - 【查询成功】学号: 202408170107, 姓名: lianglijian
+2026-03-19 20:55:54,244 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:55:54] "GET /api/student/202408170107 HTTP/1.1" 200 -
+2026-03-19 20:55:54,311 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:55:54] "DELETE /api/student/202408170107 HTTP/1.1" 200 -
+2026-03-19 20:56:23,724 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:56:23,725 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:56:25,721 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:56:25,730 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:56:25,732 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:56:25] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:56:25,765 - app.utils.logger - INFO - 【查询学生】学号: 202408170107
+2026-03-19 20:56:25,768 - app.utils.logger - INFO - 【查询成功】学号: 202408170107, 姓名: lianglijian
+2026-03-19 20:56:25,770 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:56:25] "GET /api/student/202408170107 HTTP/1.1" 200 -
+2026-03-19 20:56:25,810 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:56:25] "DELETE /api/student/202408170107 HTTP/1.1" 200 -
+2026-03-19 20:56:51,602 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 20:56:51,603 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 20:56:53,208 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 20:56:53,218 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 20:56:53,219 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:56:53] "POST /upload HTTP/1.1" 200 -
+2026-03-19 20:56:53,254 - app.utils.logger - INFO - 【查询学生】学号: 202408170107
+2026-03-19 20:56:53,257 - app.utils.logger - INFO - 【查询成功】学号: 202408170107, 姓名: lianglijian
+2026-03-19 20:56:53,258 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:56:53] "GET /api/student/202408170107 HTTP/1.1" 200 -
+2026-03-19 20:56:53,315 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 20:56:53] "DELETE /api/student/202408170107 HTTP/1.1" 200 -
+2026-03-19 21:02:09,341 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 21:02:09] "[33mGET /api/student/ HTTP/1.1[0m" 404 -
+2026-03-19 21:02:20,421 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 21:02:20] "[33mGET /api/student/uploads/202408170107_1773924245.txt HTTP/1.1[0m" 404 -
+2026-03-19 21:12:51,053 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-19 21:12:51,055 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-19 21:12:53,521 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-19 21:12:53,527 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-19 21:12:53,528 - werkzeug - INFO - 127.0.0.1 - - [19/Mar/2026 21:12:53] "POST /upload HTTP/1.1" 200 -
+2026-03-19 21:32:51,242 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-19 21:32:51,242 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-19 21:32:51,244 - werkzeug - INFO -  * Restarting with stat
+2026-03-19 21:32:52,823 - werkzeug - WARNING -  * Debugger is active!
+2026-03-19 21:32:52,834 - werkzeug - INFO -  * Debugger PIN: 136-136-243

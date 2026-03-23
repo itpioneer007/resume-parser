@@ -1,0 +1,409 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "学生简历解析系统 API",
+    "description": "学生简历上传、解析、画像管理的后端接口",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:5000",
+      "description": "本地开发服务器"
+    }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "tags": ["系统"],
+        "summary": "健康检查",
+        "description": "检查服务是否正常运行",
+        "responses": {
+          "200": {
+            "description": "服务正常",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer", "example": 200 },
+                    "message": { "type": "string", "example": "服务正常运行" },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "status": { "type": "string", "example": "healthy" },
+                        "timestamp": { "type": "number" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/": {
+      "get": {
+        "tags": ["系统"],
+        "summary": "首页接口",
+        "description": "获取API基本信息和可用端点",
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer", "example": 200 },
+                    "message": { "type": "string" },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "version": { "type": "string" },
+                        "endpoints": { "type": "object" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/upload": {
+      "post": {
+        "tags": ["文件上传"],
+        "summary": "上传简历文件",
+        "description": "上传学生简历文件（PDF/Word/图片），自动解析为10维度评分",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "resume": {
+                    "type": "string",
+                    "format": "binary",
+                    "description": "简历文件（PDF/DOCX/TXT/图片）"
+                  },
+                  "student_id": {
+                    "type": "string",
+                    "description": "学号（必填）"
+                  },
+                  "name": {
+                    "type": "string",
+                    "description": "姓名（必填）"
+                  }
+                },
+                "required": ["resume", "student_id", "name"]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "上传成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer", "example": 200 },
+                    "message": { "type": "string", "example": "上传成功" },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "student_id": { "type": "string" },
+                        "name": { "type": "string" },
+                        "file_path": { "type": "string" },
+                        "text_extracted": { "type": "boolean" },
+                        "text_length": { "type": "integer" },
+                        "scores": {
+                          "type": "object",
+                          "properties": {
+                            "skill_score": { "type": "integer" },
+                            "certificate_score": { "type": "integer" },
+                            "innovation_score": { "type": "integer" },
+                            "learning_score": { "type": "integer" },
+                            "pressure_score": { "type": "integer" },
+                            "communication_score": { "type": "integer" },
+                            "internship_score": { "type": "integer" },
+                            "teamwork_score": { "type": "integer" },
+                            "leadership_score": { "type": "integer" },
+                            "project_score": { "type": "integer" }
+                          }
+                        },
+                        "completeness": { "type": "number" },
+                        "competitiveness": { "type": "number" },
+                        "is_update": { "type": "boolean" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "请求参数错误"
+          },
+          "500": {
+            "description": "服务器内部错误"
+          }
+        }
+      }
+    },
+    "/api/student/{student_id}": {
+      "get": {
+        "tags": ["学生画像"],
+        "summary": "查询单个学生画像",
+        "parameters": [
+          {
+            "name": "student_id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" },
+            "description": "学号"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功"
+          },
+          "404": {
+            "description": "学生不存在"
+          }
+        }
+      },
+      "put": {
+        "tags": ["学生画像"],
+        "summary": "更新学生画像",
+        "parameters": [
+          {
+            "name": "student_id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": "string" },
+                  "skill_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+                  "certificate_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+                  "innovation_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+                  "learning_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+                  "pressure_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+                  "communication_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+                  "internship_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+                  "teamwork_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+                  "leadership_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+                  "project_score": { "type": "integer", "minimum": 0, "maximum": 100 }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "更新成功" },
+          "404": { "description": "学生不存在" }
+        }
+      },
+      "delete": {
+        "tags": ["学生画像"],
+        "summary": "删除学生画像",
+        "parameters": [
+          {
+            "name": "student_id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": { "description": "删除成功" },
+          "404": { "description": "学生不存在" }
+        }
+      }
+    },
+    "/api/students": {
+      "get": {
+        "tags": ["学生画像"],
+        "summary": "查询所有学生画像（分页）",
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": { "type": "integer", "default": 1 },
+            "description": "页码"
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "schema": { "type": "integer", "default": 10 },
+            "description": "每页数量"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer" },
+                    "message": { "type": "string" },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "students": { "type": "array" },
+                        "total": { "type": "integer" },
+                        "pages": { "type": "integer" },
+                        "current_page": { "type": "integer" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/student/manual": {
+      "post": {
+        "tags": ["学生画像"],
+        "summary": "手动创建学生画像",
+        "description": "不通过简历上传，直接手动输入10维度评分创建学生画像",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["student_id", "name"],
+                "properties": {
+                  "student_id": { "type": "string", "description": "学号" },
+                  "name": { "type": "string", "description": "姓名" },
+                  "skill_score": { "type": "integer", "default": 50 },
+                  "certificate_score": { "type": "integer", "default": 50 },
+                  "innovation_score": { "type": "integer", "default": 50 },
+                  "learning_score": { "type": "integer", "default": 50 },
+                  "pressure_score": { "type": "integer", "default": 50 },
+                  "communication_score": { "type": "integer", "default": 50 },
+                  "internship_score": { "type": "integer", "default": 50 },
+                  "teamwork_score": { "type": "integer", "default": 50 },
+                  "leadership_score": { "type": "integer", "default": 50 },
+                  "project_score": { "type": "integer", "default": 50 }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "创建成功" },
+          "400": { "description": "学号已存在或参数错误" }
+        }
+      }
+    },
+    "/api/market-data/upload": {
+      "post": {
+        "tags": ["市场数据"],
+        "summary": "上传市场岗位数据",
+        "description": "上传Excel文件解析市场岗位数据（简化版，仅解析不保存）",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary",
+                    "description": "Excel文件（.xlsx）"
+                  }
+                },
+                "required": ["file"]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "解析成功" },
+          "400": { "description": "文件格式错误" }
+        }
+      }
+    },
+    "/api/market-data": {
+      "get": {
+        "tags": ["市场数据"],
+        "summary": "获取市场数据",
+        "description": "获取默认市场平均分数据",
+        "responses": {
+          "200": {
+            "description": "查询成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "averages": {
+                      "type": "object",
+                      "description": "10维度市场平均分"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/market-data/statistics": {
+      "get": {
+        "tags": ["市场数据"],
+        "summary": "获取市场数据统计",
+        "description": "获取市场数据统计信息（简化版，返回默认数据）",
+        "responses": {
+          "200": { "description": "查询成功" }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "StudentProfile": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "student_id": { "type": "string" },
+          "name": { "type": "string" },
+          "file_path": { "type": "string" },
+          "original_filename": { "type": "string" },
+          "file_size": { "type": "integer" },
+          "text_extracted": { "type": "boolean" },
+          "text_length": { "type": "integer" },
+          "skill_score": { "type": "integer" },
+          "certificate_score": { "type": "integer" },
+          "innovation_score": { "type": "integer" },
+          "learning_score": { "type": "integer" },
+          "pressure_score": { "type": "integer" },
+          "communication_score": { "type": "integer" },
+          "internship_score": { "type": "integer" },
+          "teamwork_score": { "type": "integer" },
+          "leadership_score": { "type": "integer" },
+          "project_score": { "type": "integer" },
+          "completeness": { "type": "number" },
+          "competitiveness": { "type": "number" },
+          "created_at": { "type": "string", "format": "date-time" },
+          "updated_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    }
+  }
+}

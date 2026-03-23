@@ -1,0 +1,824 @@
+2026-03-20 09:01:15,087 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-20 09:01:15,088 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-20 09:01:15,092 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 09:01:17,382 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 09:01:17,403 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 09:02:25,413 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:02:25,416 - app.utils.logger - WARNING - 【上传失败】缺少文件字段
+2026-03-20 09:02:25,418 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:02:25] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-20 09:02:46,023 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:02:46,031 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: , 文件名: 测试简历1.txt
+2026-03-20 09:02:46,035 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:02:46] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-20 09:03:01,016 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:03:01,018 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: , 文件名: 测试简历1.txt
+2026-03-20 09:03:01,019 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:03:01] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-20 09:03:35,257 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:03:35,260 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-20 09:03:37,527 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 09:03:37,587 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-20 09:03:37,589 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:03:37] "POST /upload HTTP/1.1" 200 -
+2026-03-20 09:04:22,387 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:04:22,389 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-20 09:04:24,196 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 09:04:24,217 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-20 09:04:24,219 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:04:24] "POST /upload HTTP/1.1" 200 -
+2026-03-20 09:04:29,829 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:04:29,831 - app.utils.logger - INFO - 【文件上传】学号: , 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-20 09:04:29,832 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:04:29] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-20 09:06:24,582 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:06:24,583 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:06:24] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-20 09:07:16,872 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:07:16,873 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:07:16] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-20 09:07:38,252 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:07:38,282 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: codeblocks.exe
+2026-03-20 09:07:38,288 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:07:38] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-20 09:09:24,669 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:09:24,672 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.pdf
+2026-03-20 09:09:25,368 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-20 09:09:25,369 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:09:25] "POST /upload HTTP/1.1" 200 -
+2026-03-20 09:12:13,743 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:12:13,746 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 未命名2_加水印.pdf
+2026-03-20 09:12:15,844 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 09:12:15,864 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 28495 bytes
+2026-03-20 09:12:15,866 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:12:15] "POST /upload HTTP/1.1" 200 -
+2026-03-20 09:14:54,429 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:14:54,434 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 新建 DOC 文档.docx
+2026-03-20 09:14:55,139 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 14336 bytes
+2026-03-20 09:14:55,141 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:14:55] "POST /upload HTTP/1.1" 200 -
+2026-03-20 09:15:17,364 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:15:17,367 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 新建 DOC 文档.docx
+2026-03-20 09:15:18,006 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 14336 bytes
+2026-03-20 09:15:18,007 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:15:18] "POST /upload HTTP/1.1" 200 -
+2026-03-20 09:17:20,573 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:17:20,583 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 新建 DOCX 文档.docx
+2026-03-20 09:17:23,459 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 09:17:23,472 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 11404 bytes
+2026-03-20 09:17:23,473 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:17:23] "POST /upload HTTP/1.1" 200 -
+2026-03-20 09:19:06,135 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:19:06,139 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 新建 DOCX 文档.doc
+2026-03-20 09:19:06,140 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:19:06] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-20 09:20:18,261 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:20:18,270 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 新建 DOCX 文档.docx
+2026-03-20 09:20:20,598 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 09:20:20,612 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 11404 bytes
+2026-03-20 09:20:20,613 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:20:20] "POST /upload HTTP/1.1" 200 -
+2026-03-20 09:27:19,767 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 09:27:19,772 - app.utils.logger - WARNING - 【上传失败】缺少文件字段
+2026-03-20 09:27:19,774 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:27:19] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-20 09:30:43,416 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 3 column 5 (char 34)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 5 (char 34)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 77, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 3 column 5 (char 34)
+2026-03-20 09:30:43,432 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:30:43] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 09:30:55,979 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 4 column 5 (char 70)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 4 column 5 (char 70)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 77, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 4 column 5 (char 70)
+2026-03-20 09:30:55,999 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:30:55] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 09:31:20,079 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Invalid control character at: line 4 column 42 (char 107)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 4 column 42 (char 107)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 77, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Invalid control character at: line 4 column 42 (char 107)
+2026-03-20 09:31:20,084 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:31:20] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 09:31:45,156 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Invalid control character at: line 4 column 44 (char 111)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 4 column 44 (char 111)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 77, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Invalid control character at: line 4 column 44 (char 111)
+2026-03-20 09:31:45,162 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:31:45] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 09:33:09,460 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Invalid control character at: line 5 column 25 (char 117)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 5 column 25 (char 117)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 77, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Invalid control character at: line 5 column 25 (char 117)
+2026-03-20 09:33:09,498 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:33:09] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 09:33:25,599 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Invalid control character at: line 5 column 44 (char 136)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 5 column 44 (char 136)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 77, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Invalid control character at: line 5 column 44 (char 136)
+2026-03-20 09:33:25,607 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:33:25] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 09:35:56,181 - app.utils.logger - INFO - 【创建学生】学号: 2024087170218, 姓名: huangyujun
+2026-03-20 09:35:58,268 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 09:35:58,286 - app.utils.logger - INFO - 【创建成功】学号: 2024087170218, 完整度: 1.0, 竞争力: 100.0
+2026-03-20 09:35:58,295 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 09:35:58] "POST /api/student/manual HTTP/1.1" 200 -
+2026-03-20 10:20:50,665 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-20 10:20:50,666 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-20 10:20:50,668 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 10:20:52,188 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 10:20:52,201 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 10:27:46,464 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 3 column 5 (char 31)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 5 (char 31)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 84, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 3 column 5 (char 31)
+2026-03-20 10:27:46,474 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:27:46] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:28:03,032 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 3 column 5 (char 31)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 5 (char 31)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 84, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 3 column 5 (char 31)
+2026-03-20 10:28:03,038 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:28:03] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:28:08,588 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 3 column 5 (char 31)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 5 (char 31)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 84, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 3 column 5 (char 31)
+2026-03-20 10:28:08,594 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:28:08] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:28:25,159 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 6 column 13 (char 135)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 6 column 13 (char 135)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 84, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 6 column 13 (char 135)
+2026-03-20 10:28:25,163 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:28:25] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:28:27,714 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 5 column 5 (char 100)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 5 column 5 (char 100)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 84, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 5 column 5 (char 100)
+2026-03-20 10:28:27,717 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:28:27] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:28:31,146 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 6 column 13 (char 135)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 6 column 13 (char 135)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 84, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 6 column 13 (char 135)
+2026-03-20 10:28:31,149 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:28:31] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:29:12,759 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 6 column 13 (char 135)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 6 column 13 (char 135)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 84, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 6 column 13 (char 135)
+2026-03-20 10:29:12,763 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:29:12] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:29:55,498 - app.utils.logger - INFO - 【创建学生】学号: 202408180921, 姓名: zhangsan
+2026-03-20 10:29:55,522 - app.utils.logger - ERROR - 【创建失败】错误: 'list' object has no attribute 'replace'
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 116, in create_student_manual
+    resume_content = resume_content.replace('\r\n', '\n').replace('\r', '\n')
+                     ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'replace'
+2026-03-20 10:29:55,524 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:29:55] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:30:19,814 - app.utils.logger - ERROR - 【创建失败】错误: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 4 column 5 (char 65)
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 611, in get_json
+    rv = self.json_module.loads(data)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\json\provider.py", line 188, in loads
+    return json.loads(s, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\19507\AppData\Local\Programs\Python\Python314\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 4 column 5 (char 65)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 84, in create_student_manual
+    data = request.get_json()
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 620, in get_json
+    rv = self.on_json_loading_failed(e)
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\flask\wrappers.py", line 130, in on_json_loading_failed
+    return super().on_json_loading_failed(e)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\venv\Lib\site-packages\werkzeug\wrappers\request.py", line 645, in on_json_loading_failed
+    raise BadRequest(f"Failed to decode JSON object: {e}")
+werkzeug.exceptions.BadRequest: 400 Bad Request: Failed to decode JSON object: Expecting ',' delimiter: line 4 column 5 (char 65)
+2026-03-20 10:30:19,821 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:30:19] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:30:24,481 - app.utils.logger - INFO - 【创建学生】学号: 202408180921, 姓名: zhangsan
+2026-03-20 10:30:24,484 - app.utils.logger - ERROR - 【创建失败】错误: 'list' object has no attribute 'replace'
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 116, in create_student_manual
+    resume_content = resume_content.replace('\r\n', '\n').replace('\r', '\n')
+                     ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'replace'
+2026-03-20 10:30:24,487 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:30:24] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:31:47,385 - app.utils.logger - INFO - 【创建学生】学号: 202408180921, 姓名: zhangsan
+2026-03-20 10:31:47,387 - app.utils.logger - ERROR - 【创建失败】错误: 'list' object has no attribute 'replace'
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 116, in create_student_manual
+    resume_content = resume_content.replace('\r\n', '\n').replace('\r', '\n')
+                     ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'replace'
+2026-03-20 10:31:47,388 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:31:47] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:32:03,178 - app.utils.logger - INFO - 【创建学生】学号: 20230005, 姓名: 赵六
+2026-03-20 10:32:03,180 - app.utils.logger - ERROR - 【创建失败】错误: 'list' object has no attribute 'replace'
+Traceback (most recent call last):
+  File "C:\Users\19507\Documents\trae_projects\first_step\resume_parser\app\routes\student_routes.py", line 116, in create_student_manual
+    resume_content = resume_content.replace('\r\n', '\n').replace('\r', '\n')
+                     ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'replace'
+2026-03-20 10:32:03,182 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:32:03] "[35m[1mPOST /api/student/manual HTTP/1.1[0m" 500 -
+2026-03-20 10:32:12,672 - app.utils.logger - INFO - 【创建学生】学号: 20230005, 姓名: 赵六
+2026-03-20 10:32:12,679 - app.utils.logger - INFO - 【保存简历】文件: 20230005_1773973932.txt, 大小: 379 bytes
+2026-03-20 10:32:14,675 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 10:32:14,685 - app.utils.logger - INFO - 【创建成功】学号: 20230005, 完整度: 1.0, 竞争力: 100.0
+2026-03-20 10:32:14,689 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:32:14] "POST /api/student/manual HTTP/1.1" 200 -
+2026-03-20 10:33:01,700 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\student_routes.py', reloading
+2026-03-20 10:33:02,081 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 10:33:04,088 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 10:33:04,100 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 10:33:49,616 - app.utils.logger - INFO - 【创建学生】学号: 20230005, 姓名: 赵六
+2026-03-20 10:33:49,623 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:33:49] "[31m[1mPOST /api/student/manual HTTP/1.1[0m" 400 -
+2026-03-20 10:33:57,590 - app.utils.logger - INFO - 【创建学生】学号: 20230006, 姓名: 赵六
+2026-03-20 10:33:57,592 - app.utils.logger - INFO - 【简历格式】数组格式，已转换为字符串
+2026-03-20 10:33:57,594 - app.utils.logger - INFO - 【保存简历】文件: 20230006_1773974037.txt, 大小: 308 bytes
+2026-03-20 10:33:59,546 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 10:33:59,554 - app.utils.logger - INFO - 【创建成功】学号: 20230006, 完整度: 1.0, 竞争力: 100.0
+2026-03-20 10:33:59,558 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 10:33:59] "POST /api/student/manual HTTP/1.1" 200 -
+2026-03-20 11:14:49,534 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:14:50,156 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:14:51,723 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:14:51,735 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:22:18,342 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:22:18,953 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:24:10,548 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-20 11:24:10,548 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-20 11:24:10,550 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:24:11,937 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:24:11,950 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:24:38,767 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:24:38,770 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:24:38] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-20 11:24:49,635 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:24:49,639 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:24:49] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-20 11:25:36,095 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-20 11:25:36,096 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-20 11:25:36,098 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:25:37,509 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:25:37,521 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:25:49,485 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:25:49,488 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:25:49] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-20 11:26:19,464 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:26:19,468 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:26:19] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-20 11:27:33,373 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:27:34,034 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:27:35,810 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:27:35,823 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:27:35,983 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:27:35,985 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:27:35] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-20 11:27:42,467 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:27:42,471 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:27:42] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-20 11:27:57,058 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:27:57,577 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:27:59,139 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:27:59,151 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:27:59,301 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:27:59,303 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:27:59] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-20 11:29:20,996 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:29:21,673 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:29:23,211 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:29:23,224 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:29:23,370 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:29:23,372 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:29:23] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-03-20 11:32:32,851 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:32:33,123 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:32:34,735 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:32:34,748 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:33:33,046 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:33:33,645 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:33:35,192 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:33:35,203 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:33:35,343 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:33:35,345 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-20 11:33:37,199 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 11:33:37,253 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-20 11:33:37,256 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:33:37] "POST /upload HTTP/1.1" 200 -
+2026-03-20 11:33:40,614 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:33:40,616 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: , 文件名: 测试简历.txt
+2026-03-20 11:33:40,617 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:33:40] "POST /upload HTTP/1.1" 200 -
+2026-03-20 11:33:45,505 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:33:45,507 - app.utils.logger - INFO - 【文件上传】学号: , 姓名: , 文件名: 测试简历.txt
+2026-03-20 11:33:45,508 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:33:45] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-20 11:35:11,765 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:35:12,424 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:35:14,209 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:35:14,222 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:35:14,387 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:35:14,388 - app.utils.logger - INFO - 【文件上传】学号: , 姓名: , 文件名: 测试简历.txt
+2026-03-20 11:35:14,389 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:35:14] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-20 11:35:39,662 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:35:40,314 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:35:42,007 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:35:42,021 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:35:42,190 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:35:42,191 - app.utils.logger - INFO - 【文件上传】学号: , 姓名: , 文件名: 测试简历.txt
+2026-03-20 11:35:42,192 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:35:42] "POST /upload HTTP/1.1" 200 -
+2026-03-20 11:35:57,933 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:35:58,449 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:36:00,009 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:36:00,024 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:36:06,957 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:36:06,959 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: , 文件名: 测试简历.txt
+2026-03-20 11:36:06,961 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:36:06] "POST /upload HTTP/1.1" 200 -
+2026-03-20 11:44:49,639 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 11:44:50,221 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 11:44:51,961 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 11:44:51,972 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 11:58:07,468 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:58:07,471 - app.utils.logger - WARNING - 【上传失败】缺少文件字段
+2026-03-20 11:58:07,472 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:58:07] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2026-03-20 11:58:31,792 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 11:58:31,795 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历1.txt
+2026-03-20 11:58:34,565 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 11:58:34,601 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 2844 bytes
+2026-03-20 11:58:34,607 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 11:58:34] "POST /upload HTTP/1.1" 200 -
+2026-03-20 12:05:52,619 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 12:05:52,885 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 12:05:54,437 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 12:05:54,450 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 12:10:12,591 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 12:10:12,593 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历1.txt
+2026-03-20 12:10:14,879 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 12:10:14,923 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 2844 bytes
+2026-03-20 12:10:14,927 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 12:10:14] "POST /upload HTTP/1.1" 200 -
+2026-03-20 16:05:25,022 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-20 16:05:25,023 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-20 16:05:25,026 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 16:05:26,422 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 16:05:26,436 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 16:57:31,857 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 16:57:32,360 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 16:57:34,067 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 16:57:34,078 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:05:41,391 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:05:42,198 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:05:44,051 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:05:44,063 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:08:26,437 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:08:27,022 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:08:28,539 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:08:28,551 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:12:46,447 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:12:46,829 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:12:48,328 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:12:48,338 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:16:08,924 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:16:09,556 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:16:11,086 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:16:11,102 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:18:01,434 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:18:02,024 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:18:03,870 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:18:03,881 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:21:06,703 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:21:07,303 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:21:08,802 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:21:08,828 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:24:25,285 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:24:25,885 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:24:27,724 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:24:27,736 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:25:45,438 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:25:46,021 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:25:47,621 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:25:47,633 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:34:54,835 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:34:55,457 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:34:57,174 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:34:57,185 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:37:07,852 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:37:08,306 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:37:09,873 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:37:09,885 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:37:54,987 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:37:55,826 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:37:57,456 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:37:57,469 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:39:14,404 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:39:14,963 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:39:16,483 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:39:16,495 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:40:24,989 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 17:40:25,692 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 17:40:27,167 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 17:40:27,180 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 17:42:42,359 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:00:16,443 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-20 19:00:16,443 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-20 19:00:16,446 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:00:17,966 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:00:17,982 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:00:50,411 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-20 19:00:50,415 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-20 19:00:53,024 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-20 19:00:53,082 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-20 19:00:53,084 - werkzeug - INFO - 127.0.0.1 - - [20/Mar/2026 19:00:53] "POST /upload HTTP/1.1" 200 -
+2026-03-20 19:03:44,422 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:03:44,780 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:03:46,577 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:03:46,589 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:04:52,734 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:04:53,347 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:04:54,868 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:04:54,882 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:05:31,073 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:05:31,745 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:05:33,261 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:05:33,273 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:06:54,919 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:06:55,675 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:06:57,384 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:06:57,399 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:08:54,817 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:08:55,370 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:08:56,799 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:08:56,812 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:09:06,733 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:09:07,007 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:09:08,599 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:09:08,611 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:11:34,225 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:11:34,818 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:11:36,272 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:11:36,284 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:12:22,796 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:12:23,367 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:12:24,778 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:12:24,799 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:24:47,706 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:24:48,394 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:24:49,958 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:24:49,976 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:25:32,242 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:25:32,940 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:25:34,427 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:25:34,439 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:27:08,692 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:27:08,962 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:27:10,558 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:27:10,571 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:27:24,900 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:27:25,574 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:27:27,227 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:27:27,239 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:29:17,699 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:29:18,266 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:29:19,861 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:29:19,881 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-20 19:33:03,328 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-20 19:33:03,959 - werkzeug - INFO -  * Restarting with stat
+2026-03-20 19:33:05,606 - werkzeug - WARNING -  * Debugger is active!
+2026-03-20 19:33:05,617 - werkzeug - INFO -  * Debugger PIN: 136-136-243

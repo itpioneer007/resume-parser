@@ -1,0 +1,153 @@
+2026-03-23 17:40:42,145 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-23 17:40:42,145 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-23 17:40:42,148 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 17:40:44,048 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 17:40:44,061 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 17:41:54,207 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-23 17:41:54,211 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-23 17:41:57,304 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 17:41:57,572 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-23 17:41:57,575 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 17:41:57] "POST /upload HTTP/1.1" 200 -
+2026-03-23 17:44:25,502 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-23 17:44:25,509 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-23 17:44:28,767 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 17:44:29,068 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-23 17:44:29,072 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 17:44:29] "POST /upload HTTP/1.1" 200 -
+2026-03-23 17:59:44,748 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 17:59:44] "[33mGET /api/student/ HTTP/1.1[0m" 404 -
+2026-03-23 18:01:27,735 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:01:27] "[33mGET /api/student/ HTTP/1.1[0m" 404 -
+2026-03-23 18:01:31,598 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:01:31] "[33mGET /api/student/ HTTP/1.1[0m" 404 -
+2026-03-23 18:01:54,114 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:01:54] "GET /health HTTP/1.1" 200 -
+2026-03-23 18:03:06,582 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:03:06] "[33mGET /api/student/ HTTP/1.1[0m" 404 -
+2026-03-23 18:04:20,894 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:04:20] "[33mGET /api/student/ HTTP/1.1[0m" 404 -
+2026-03-23 18:04:42,664 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:04:42] "[33mGET /api/student/ HTTP/1.1[0m" 404 -
+2026-03-23 18:05:07,114 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:05:07] "[33mGET /api/student/ HTTP/1.1[0m" 404 -
+2026-03-23 18:07:44,060 - app.utils.logger - INFO - 【查询学生】学号: 202408170107
+2026-03-23 18:07:44,064 - app.utils.logger - INFO - 【查询成功】学号: 202408170107, 姓名: lianglijian
+2026-03-23 18:07:44,065 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:07:44] "GET /api/student/202408170107 HTTP/1.1" 200 -
+2026-03-23 18:08:23,796 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:08:23] "[33mGET /api/student/202408170107uploads/202408170107_1773924245.txt HTTP/1.1[0m" 404 -
+2026-03-23 18:08:39,080 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:08:39] "[33mGET /api/student/uploads/202408170107_1773924245.txt HTTP/1.1[0m" 404 -
+2026-03-23 18:08:56,493 - app.utils.logger - INFO - 【查询学生】学号: 202408170107
+2026-03-23 18:08:56,496 - app.utils.logger - INFO - 【查询成功】学号: 202408170107, 姓名: lianglijian
+2026-03-23 18:08:56,497 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:08:56] "GET /api/student/202408170107 HTTP/1.1" 200 -
+2026-03-23 18:11:27,956 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-23 18:11:27,959 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历2.txt
+2026-03-23 18:11:31,039 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 18:11:31,278 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 634 bytes
+2026-03-23 18:11:31,279 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:11:31] "POST /upload HTTP/1.1" 200 -
+2026-03-23 18:18:46,301 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\services\\market_service.py', reloading
+2026-03-23 18:18:46,630 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 18:18:49,225 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 18:18:49,240 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 18:55:02,593 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-23 18:55:02,603 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历2.txt
+2026-03-23 18:55:06,317 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 18:55:06,760 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 634 bytes
+2026-03-23 18:55:06,765 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:55:06] "POST /upload HTTP/1.1" 200 -
+2026-03-23 18:55:31,352 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-23 18:55:31,356 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历2.txt
+2026-03-23 18:55:34,168 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 18:55:34,480 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 634 bytes
+2026-03-23 18:55:34,482 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 18:55:34] "POST /upload HTTP/1.1" 200 -
+2026-03-23 19:02:53,913 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\services\\ai_service.py', reloading
+2026-03-23 19:02:54,560 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:02:59,193 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:02:59,229 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:03:12,672 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\services\\scoring_service.py', reloading
+2026-03-23 19:03:13,251 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:03:17,001 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:03:17,032 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:03:47,456 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\services\\market_service.py', reloading
+2026-03-23 19:03:48,263 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:03:52,878 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:03:52,916 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:04:12,244 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\models\\student_profile.py', reloading
+2026-03-23 19:04:13,177 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:04:16,757 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:04:16,780 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:04:28,456 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\student_routes.py', reloading
+2026-03-23 19:04:29,075 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:04:32,679 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:04:32,704 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:08:56,120 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\init_db.py', reloading
+2026-03-23 19:08:56,726 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:09:00,037 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:09:00,108 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:20:18,211 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\services\\scoring_service.py', reloading
+2026-03-23 19:20:19,150 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:20:23,824 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:20:23,906 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:21:18,155 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\services\\market_service.py', reloading
+2026-03-23 19:21:18,846 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:21:22,684 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:21:22,717 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:21:47,362 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-23 19:21:48,019 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:21:51,642 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:21:51,701 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:21:54,718 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\upload_routes.py', reloading
+2026-03-23 19:21:55,360 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:21:58,447 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:21:58,500 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:22:13,873 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\student_routes.py', reloading
+2026-03-23 19:22:14,460 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:22:18,667 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:22:18,698 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:22:25,065 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\routes\\student_routes.py', reloading
+2026-03-23 19:22:25,698 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:22:29,991 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:22:30,016 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:22:44,079 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-23 19:22:44,079 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-23 19:22:44,084 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:22:48,625 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:22:48,697 - werkzeug - INFO -  * Debugger PIN: 226-276-955
+2026-03-23 19:27:19,024 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-23 19:27:19,039 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历2.txt
+2026-03-23 19:27:22,409 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 19:27:23,241 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 634 bytes
+2026-03-23 19:27:23,245 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 19:27:23] "POST /upload HTTP/1.1" 200 -
+2026-03-23 19:34:51,321 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\services\\market_service.py', reloading
+2026-03-23 19:34:51,548 - werkzeug - INFO -  * Detected change in 'C:\\Users\\19507\\Documents\\trae_projects\\first_step\\resume_parser\\app\\services\\market_service.py', reloading
+2026-03-23 19:34:52,095 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:34:52,465 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:34:56,511 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:34:56,603 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:34:57,128 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:34:57,170 - werkzeug - INFO -  * Debugger PIN: 226-276-955
+2026-03-23 19:35:32,026 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-23 19:35:32,026 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-23 19:35:32,029 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:35:35,125 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:35:35,154 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:35:55,872 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-23 19:35:55,885 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历2.txt
+2026-03-23 19:35:59,408 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 19:36:00,643 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 634 bytes
+2026-03-23 19:36:00,647 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 19:36:00] "POST /upload HTTP/1.1" 200 -
+2026-03-23 19:37:11,667 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.159.52.82:5000
+2026-03-23 19:37:11,674 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-23 19:37:11,686 - werkzeug - INFO -  * Restarting with stat
+2026-03-23 19:37:15,670 - werkzeug - WARNING -  * Debugger is active!
+2026-03-23 19:37:15,735 - werkzeug - INFO -  * Debugger PIN: 136-136-243
+2026-03-23 19:37:21,474 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-23 19:37:21,480 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历2.txt
+2026-03-23 19:37:23,830 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 19:37:24,967 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 634 bytes
+2026-03-23 19:37:24,978 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 19:37:24] "POST /upload HTTP/1.1" 200 -
+2026-03-23 19:38:04,121 - app.utils.logger - INFO - 【文件上传】收到上传请求
+2026-03-23 19:38:04,127 - app.utils.logger - INFO - 【文件上传】学号: 202408170107, 姓名: lianglijian, 文件名: 测试简历.txt
+2026-03-23 19:38:06,539 - httpx - INFO - HTTP Request: POST https://open.bigmodel.cn/api/paas/v4/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 19:38:07,508 - app.utils.logger - INFO - 【上传成功】学号: 202408170107, 文件大小: 985 bytes
+2026-03-23 19:38:07,515 - werkzeug - INFO - 127.0.0.1 - - [23/Mar/2026 19:38:07] "POST /upload HTTP/1.1" 200 -
