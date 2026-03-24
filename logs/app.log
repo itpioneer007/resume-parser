@@ -1,0 +1,19 @@
+2026-03-24 20:45:47.995 | INFO     | __main__:<module>:108 - 🚀 启动服务器: 0.0.0.0:5000
+2026-03-24 20:45:49.426 | INFO     | main:lifespan:44 - 🚀 正在启动应用...
+2026-03-24 20:45:49.561 | INFO     | main:lifespan:46 - ✅ 数据库初始化完成
+2026-03-24 20:45:49.561 | INFO     | app.services.market_service:get_job_profiles:48 - 📖 正在读取岗位画像库...
+2026-03-24 20:45:49.638 | INFO     | app.services.market_service:get_job_profiles:52 - ✅ 成功读取 9431 个岗位数据
+2026-03-24 20:45:49.652 | INFO     | app.services.market_service:get_job_profiles:80 - ✅ 数据已缓存，共 9431 个岗位
+2026-03-24 20:45:49.653 | INFO     | main:lifespan:51 - ✅ 市场数据预加载完成
+2026-03-24 21:15:12.995 | INFO     | app.api.v1.upload:upload_resume:39 - 【上传】开始处理: student_id=202408170107, name=梁礼健, file=测试简历.txt
+2026-03-24 21:15:13.001 | INFO     | app.api.v1.upload:upload_resume:50 - 【上传】文件已保存: uploads\202408170107_1774358112.txt
+2026-03-24 21:15:13.005 | INFO     | app.api.v1.upload:upload_resume:54 - 【上传】文本提取完成: 长度=464
+2026-03-24 21:15:13.005 | WARNING  | app.services.ai_service:parse_resume:45 - ⚠️ AI 服务不可用，使用模拟数据
+2026-03-24 21:15:13.005 | INFO     | app.api.v1.upload:upload_resume:58 - 【上传】AI 解析完成: {'专业技能': 90, '证书要求': 57, '创新能力': 51, '学习能力': 67, '抗压能力': 65, '沟通能力': 64, '实习能力': 58, '团队协作': 56, '项目管理': 84, '数据分析': 55}
+2026-03-24 21:15:13.215 | INFO     | app.api.v1.upload:upload_resume:68 - 【上传】评分完成: 完整度=1.0, 竞争力=79.62
+2026-03-24 21:15:13.231 | INFO     | app.api.v1.upload:upload_resume:109 - 【上传】创建新记录: student_id=202408170107
+2026-03-24 21:15:13.442 | INFO     | app.api.v1.upload:upload_resume:114 - 【上传】处理完成: student_id=202408170107
+2026-03-24 21:16:40.853 | INFO     | app.api.v1.students:list_students:28 - 【学生列表】查询: page=1, page_size=10
+2026-03-24 21:16:40.869 | INFO     | app.api.v1.students:list_students:46 - 【学生列表】返回 1 条记录, 总计 1 条
+2026-03-24 21:17:20.655 | INFO     | app.api.v1.students:delete_student:95 - 【删除学生】student_id=202408170107
+2026-03-24 21:17:20.831 | INFO     | app.api.v1.students:delete_student:108 - 【删除学生】成功: student_id=202408170107

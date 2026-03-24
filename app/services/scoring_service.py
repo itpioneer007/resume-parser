@@ -1,221 +1,57 @@
-# services/scoring_service.py
-# 评分计算服务 - 综合竞争力算法
+# app/services/scoring_service.py
+# 评分服务 - 完整度和竞争力计算
 
-import math
-from typing import List, Dict, Any
+import json
+import os
+from typing import Dict, List, Any
+from loguru import logger
 
 
 class ScoringService:
-    """评分计算服务类"""
+    """评分服务类"""
     
-    # 维度权重（使用中文维度名）
-    WEIGHTS = {
-        '专业技能': 0.15,        # 专业技能权重
-        '证书要求': 0.10,        # 证书权重
-        '创新能力': 0.10,        # 创新能力权重
-        '学习能力': 0.10,        # 学习能力权重
-        '抗压能力': 0.10,        # 抗压能力权重
-        '沟通能力': 0.10,        # 沟通能力权重
-        '实习能力': 0.10,        # 实习能力权重
-        '团队协作': 0.10,        # 团队协作权重
-        '项目管理': 0.05,        # 项目管理权重
-        '数据分析': 0.10         # 数据分析权重
-    }
+    DIMENSIONS = [
+        '专业技能', '证书要求', '创新能力', '学习能力', '抗压能力',
+        '沟通能力', '实习能力', '团队协作', '项目管理', '数据分析'
+    ]
     
     @staticmethod
     def calculate_completeness(scores: Dict[str, int]) -> float:
         """
         计算画像完整度
-        公式：非空且>0的维度数 / 总维度数
+        
+        非空且大于0的维度数 / 总维度数
+        
+        Args:
+            scores: 能力评分字典
+            
+        Returns:
+            完整度 (0-1)
         """
         if not scores:
             return 0.0
         
-        total_dimensions = len(scores)
-        filled_dimensions = sum(1 for score in scores.values() if score > 0)
-        completeness = filled_dimensions / total_dimensions if total_dimensions > 0 else 0.0
+        valid_count = sum(1 for score in scores.values() if score is not None and score > 0)
+        total_count = len(ScoringService.DIMENSIONS)
         
-        return round(completeness, 2)
+        return round(valid_count / total_count, 2) if total_count > 0 else 0.0
     
     @staticmethod
-    def calculate_percentile(student_score: float, all_scores: List[float]) -> float:
-        """
-        计算分位数（排名百分比）
-        
-        例如：返回90表示学生超过了90%的数据
-        """
-        if not all_scores:
-            return 50.0
-        
-        sorted_scores = sorted(all_scores)
-        n = len(sorted_scores)
-        
-        # 计算低于学生分数的数据个数
-        below_count = sum(1 for s in sorted_scores if s < student_score)
-        # 计算等于学生分数的数据个数
-        equal_count = sum(1 for s in sorted_scores if s == student_score)
-        
-        # 使用改进的分位数公式（考虑相等情况）
-        percentile = (below_count + 0.5 * equal_count) / n * 100
-        
-        return round(percentile, 2)
-    
-    @staticmethod
-    def calculate_competitiveness_percentile(
-        student_scores: Dict[str, int], 
-        all_jobs_scores: List[Dict[str, Any]]
-    ) -> float:
-        """
-        基于分位数的竞争力算法（40%权重）
-        
-        不看绝对分数，看学生在市场中的排名位置
-        """
-        if not all_jobs_scores:
-            return 50.0
-        
-        percentile_scores = {}
-        
-        for dim in ScoringService.WEIGHTS.keys():
-            student_score = student_scores.get(dim, 50)
-            
-            # 获取该维度所有岗位的分数
-            dim_scores = [job.get('scores', {}).get(dim, 50) 
-                         for job in all_jobs_scores]
-            
-            # 计算分位数
-            percentile = ScoringService.calculate_percentile(student_score, dim_scores)
-            percentile_scores[dim] = percentile
-        
-        # 加权计算综合竞争力
-        weighted_score = 0.0
-        total_weight = sum(ScoringService.WEIGHTS.values())
-        
-        for dim, weight in ScoringService.WEIGHTS.items():
-            weighted_score += percentile_scores[dim] * weight
-        
-        competitiveness = weighted_score / total_weight if total_weight > 0 else 50.0
-        
-        return round(competitiveness, 2)
-    
-    @staticmethod
-    def calculate_job_match_score(
-        student_scores: Dict[str, int], 
-        job_scores: Dict[str, int]
-    ) -> float:
-        """
-        计算学生与单个岗位的匹配度
-        
-        使用加权余弦相似度
-        """
-        # 计算加权余弦相似度
-        dot_product = 0.0
-        student_norm = 0.0
-        job_norm = 0.0
-        
-        for dim, weight in ScoringService.WEIGHTS.items():
-            s_score = student_scores.get(dim, 50) * weight
-            j_score = job_scores.get(dim, 50) * weight
-            
-            dot_product += s_score * j_score
-            student_norm += s_score ** 2
-            job_norm += j_score ** 2
-        
-        if student_norm == 0 or job_norm == 0:
-            return 0.0
-        
-        cosine_sim = dot_product / (math.sqrt(student_norm) * math.sqrt(job_norm))
-        
-        # 转换为0-100分
-        match_score = (cosine_sim + 1) / 2 * 100
-        
-        return round(match_score, 2)
-    
-    @staticmethod
-    def calculate_competitiveness_matching(
-        student_scores: Dict[str, int], 
-        all_jobs_scores: List[Dict[str, Any]], 
-        top_n: int = 20
-    ) -> float:
-        """
-        基于岗位匹配度的竞争力算法（40%权重）
-        
-        找出学生最匹配的top_n个岗位，计算平均匹配度
-        """
-        if not all_jobs_scores:
-            return 50.0
-        
-        # 计算与所有岗位的匹配度
-        match_scores = []
-        for job in all_jobs_scores:
-            job_scores = job.get('scores', {})
-            match = ScoringService.calculate_job_match_score(student_scores, job_scores)
-            match_scores.append(match)
-        
-        # 排序，取前top_n个
-        match_scores.sort(reverse=True)
-        top_matches = match_scores[:top_n]
-        
-        # 计算平均匹配度
-        avg_match = sum(top_matches) / len(top_matches) if top_matches else 50.0
-        
-        # 考虑匹配岗位的数量（机会多少）
-        # 如果匹配度>80的岗位很多，说明机会多
-        good_matches = sum(1 for m in match_scores if m > 80)
-        opportunity_bonus = min(good_matches / 100, 0.1)  # 最多加10分
-        
-        competitiveness = avg_match * (1 + opportunity_bonus)
-        
-        return round(min(competitiveness, 100), 2)
-    
-    @staticmethod
-    def calculate_advantage_score(
-        student_scores: Dict[str, int], 
-        all_jobs_scores: List[Dict[str, Any]]
-    ) -> float:
-        """
-        计算优势维度得分（20%权重）
-        
-        识别学生的TOP3优势维度，计算市场稀缺性
-        """
-        if not all_jobs_scores:
-            return 50.0
-        
-        # 识别学生的TOP3优势维度
-        student_advantages = sorted(
-            student_scores.items(),
-            key=lambda x: x[1],
-            reverse=True
-        )[:3]
-        
-        # 计算优势维度在市场中的稀缺性
-        advantage_score = 0.0
-        
-        for dim, score in student_advantages:
-            # 获取该维度所有岗位的分数
-            dim_scores = [job.get('scores', {}).get(dim, 50) 
-                         for job in all_jobs_scores]
-            
-            # 计算达到学生水平的岗位比例
-            high_score_count = sum(1 for s in dim_scores if s >= score)
-            scarcity = 1 - (high_score_count / len(dim_scores))  # 稀缺度
-            
-            advantage_score += scarcity * 100
-        
-        advantage_score /= 3  # 平均
-        
-        return round(advantage_score, 2)
-    
-    @staticmethod
-    def calculate_competitiveness_comprehensive(
-        student_scores: Dict[str, int], 
+    def calculate_competitiveness(
+        student_scores: Dict[str, int],
         all_jobs_scores: List[Dict[str, Any]]
     ) -> Dict[str, Any]:
         """
-        综合竞争力算法（推荐）
+        计算市场竞争力（综合算法）
         
-        结合：分位数排名(40%) + 岗位匹配(40%) + 优势维度(20%)
+        结合：分位数排名(40%) + 岗位匹配度(40%) + 优势维度(20%)
         
-        返回详细结果，包含各维度分析
+        Args:
+            student_scores: 学生评分
+            all_jobs_scores: 所有岗位评分列表
+            
+        Returns:
+            竞争力分析结果
         """
         if not all_jobs_scores:
             return {
@@ -228,42 +64,17 @@ class ScoringService:
             }
         
         # 1. 计算分位数排名得分 (40%权重)
-        percentile_score = ScoringService.calculate_competitiveness_percentile(
-            student_scores, all_jobs_scores
-        )
+        percentile_score = ScoringService._calculate_percentile(student_scores, all_jobs_scores)
         
         # 2. 计算岗位匹配得分 (40%权重)
-        matching_score = ScoringService.calculate_competitiveness_matching(
-            student_scores, all_jobs_scores, top_n=20
-        )
+        matching_result = ScoringService._calculate_matching(student_scores, all_jobs_scores)
+        matching_score = matching_result['score']
+        top_matching_jobs = matching_result['top_jobs']
         
         # 3. 计算优势维度得分 (20%权重)
-        advantage_score = ScoringService.calculate_advantage_score(
-            student_scores, all_jobs_scores
-        )
-        
-        # 识别TOP3优势维度
-        student_advantages = sorted(
-            student_scores.items(),
-            key=lambda x: x[1],
-            reverse=True
-        )[:3]
-        
-        # 计算最匹配的岗位
-        job_matches = []
-        for job in all_jobs_scores:
-            job_scores = job.get('scores', {})
-            match = ScoringService.calculate_job_match_score(student_scores, job_scores)
-            job_matches.append({
-                'job_title': job.get('job_title', ''),
-                'company': job.get('company', ''),
-                'match_score': match,
-                'salary': job.get('salary', '面议')
-            })
-        
-        # 排序取前5个
-        job_matches.sort(key=lambda x: x['match_score'], reverse=True)
-        top_matching_jobs = job_matches[:5]
+        advantage_result = ScoringService._calculate_advantage(student_scores, all_jobs_scores)
+        advantage_score = advantage_result['score']
+        advantages = advantage_result['advantages']
         
         # 综合计算
         competitiveness = (
@@ -274,47 +85,144 @@ class ScoringService:
         
         return {
             'competitiveness': round(competitiveness, 2),
-            'percentile_score': percentile_score,
-            'matching_score': matching_score,
-            'advantage_score': advantage_score,
-            'advantages': [
-                {'dimension': dim, 'score': score} 
-                for dim, score in student_advantages
-            ],
+            'percentile_score': round(percentile_score, 2),
+            'matching_score': round(matching_score, 2),
+            'advantage_score': round(advantage_score, 2),
+            'advantages': advantages,
             'top_matching_jobs': top_matching_jobs
         }
     
     @staticmethod
-    def calculate_competitiveness(
-        student_scores: Dict[str, int], 
-        market_averages: Dict[str, float] = None
+    def _calculate_percentile(
+        student_scores: Dict[str, int],
+        all_jobs_scores: List[Dict[str, Any]]
+    ) -> float:
+        """计算分位数排名得分"""
+        student_avg = sum(student_scores.values()) / len(student_scores) if student_scores else 0
+        
+        job_avgs = []
+        for job in all_jobs_scores:
+            job_scores = job.get('scores', {})
+            if job_scores:
+                avg = sum(job_scores.values()) / len(job_scores)
+                job_avgs.append(avg)
+        
+        if not job_avgs:
+            return 50.0
+        
+        # 计算分位数
+        job_avgs.sort()
+        position = sum(1 for avg in job_avgs if student_avg >= avg)
+        percentile = (position / len(job_avgs)) * 100
+        
+        return percentile
+    
+    @staticmethod
+    def _calculate_matching(
+        student_scores: Dict[str, int],
+        all_jobs_scores: List[Dict[str, Any]],
+        top_n: int = 5
+    ) -> Dict[str, Any]:
+        """计算岗位匹配得分"""
+        matches = []
+        
+        for job in all_jobs_scores:
+            job_scores = job.get('scores', {})
+            if job_scores:
+                match_score = ScoringService.calculate_job_match_score(student_scores, job_scores)
+                matches.append({
+                    'job_title': job.get('job_title', ''),
+                    'company': job.get('company', ''),
+                    'match_score': match_score
+                })
+        
+        if not matches:
+            return {'score': 50.0, 'top_jobs': []}
+        
+        # 排序取前N
+        matches.sort(key=lambda x: x['match_score'], reverse=True)
+        top_matches = matches[:top_n]
+        
+        # 匹配得分 = 前N个匹配度的平均值
+        avg_match = sum(m['match_score'] for m in top_matches) / len(top_matches)
+        
+        return {
+            'score': avg_match,
+            'top_jobs': top_matches
+        }
+    
+    @staticmethod
+    def _calculate_advantage(
+        student_scores: Dict[str, int],
+        all_jobs_scores: List[Dict[str, Any]]
+    ) -> Dict[str, Any]:
+        """计算优势维度得分"""
+        if not all_jobs_scores:
+            return {'score': 50.0, 'advantages': []}
+        
+        # 计算每个维度的市场平均值
+        market_avgs = {}
+        for dim in ScoringService.DIMENSIONS:
+            values = [job.get('scores', {}).get(dim, 50) for job in all_jobs_scores]
+            market_avgs[dim] = sum(values) / len(values) if values else 50
+        
+        # 找出学生的优势维度（高于市场平均）
+        advantages = []
+        for dim in ScoringService.DIMENSIONS:
+            student_score = student_scores.get(dim, 0)
+            market_avg = market_avgs.get(dim, 50)
+            if student_score > market_avg:
+                advantages.append({
+                    'dimension': dim,
+                    'score': student_score,
+                    'market_avg': round(market_avg, 2),
+                    'advantage': round(student_score - market_avg, 2)
+                })
+        
+        # 按优势程度排序
+        advantages.sort(key=lambda x: x['advantage'], reverse=True)
+        
+        # 优势得分 = 优势维度的平均超出值
+        if advantages:
+            avg_advantage = sum(a['advantage'] for a in advantages) / len(advantages)
+            advantage_score = 50 + avg_advantage  # 基础分50 + 平均优势
+        else:
+            advantage_score = 50.0
+        
+        return {
+            'score': min(100, advantage_score),
+            'advantages': advantages[:5]  # 前5个优势维度
+        }
+    
+    @staticmethod
+    def calculate_job_match_score(
+        student_scores: Dict[str, int],
+        job_scores: Dict[str, float]
     ) -> float:
         """
-        兼容旧接口的简单竞争力计算
+        计算学生与岗位的匹配度
         
-        如果没有提供市场数据，返回默认值
+        使用余弦相似度
         """
-        if market_averages is None:
-            market_averages = {key: 65 for key in ScoringService.WEIGHTS.keys()}
+        if not student_scores or not job_scores:
+            return 0.0
         
-        weighted_score = 0.0
-        total_weight = sum(ScoringService.WEIGHTS.values())
+        # 获取共同维度
+        common_dims = set(student_scores.keys()) & set(job_scores.keys())
+        if not common_dims:
+            return 0.0
         
-        for dim, weight in ScoringService.WEIGHTS.items():
-            student_score = student_scores.get(dim, 50)
-            market_avg = market_averages.get(dim, 50)
-            
-            if market_avg > 0:
-                relative_score = (student_score / market_avg) * 100
-            else:
-                relative_score = 50
-            
-            weighted_score += relative_score * weight
+        # 计算余弦相似度
+        dot_product = sum(student_scores[d] * job_scores[d] for d in common_dims)
+        student_norm = sum(student_scores[d] ** 2 for d in common_dims) ** 0.5
+        job_norm = sum(job_scores[d] ** 2 for d in common_dims) ** 0.5
         
-        if total_weight > 0:
-            competitiveness = weighted_score / total_weight
-        else:
-            competitiveness = 50.0
+        if student_norm == 0 or job_norm == 0:
+            return 0.0
         
-        competitiveness = max(0.0, min(100.0, competitiveness))
-        return round(competitiveness, 2)
+        similarity = dot_product / (student_norm * job_norm)
+        return round(similarity * 100, 2)
+
+
+# 创建全局评分服务实例
+scoring_service = ScoringService()

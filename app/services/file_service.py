@@ -1,82 +1,113 @@
-# services/file_service.py
-# 文件处理服务
+# app/services/file_service.py
+# 文件处理服务 - 文本提取
 
 import os
-import pdfplumber
-from docx import Document
-from werkzeug.utils import secure_filename
 import time
-# 尝试导入OCR库
-try:
-    from PIL import Image
-    import pytesseract
-    OCR_AVAILABLE = True
-except ImportError:
-    OCR_AVAILABLE = False
+from pathlib import Path
+from typing import Tuple, Optional
+from loguru import logger
+from config.settings import settings
 
 
 class FileService:
-    """文件处理服务类"""
-    
-    # 支持的文件扩展名
-    ALLOWED_EXTENSIONS = {'txt', 'pdf', 'docx', 'jpg', 'jpeg', 'png', 'bmp'}
+    """文件处理服务"""
     
     @staticmethod
-    def allowed_file(filename):
-        """检查文件类型是否允许"""
-        return '.' in filename and \
-               filename.rsplit('.', 1)[1].lower() in FileService.ALLOWED_EXTENSIONS
-    
-    @staticmethod
-    def generate_filename(student_id, original_filename):
-        """生成安全的文件名"""
-        timestamp = int(time.time())
-        file_ext = original_filename.rsplit('.', 1)[1].lower()
-        return f"{student_id}_{timestamp}.{file_ext}"
-    
-    @staticmethod
-    def extract_text(file_path):
+    def validate_file(filename: str, file_size: int) -> Tuple[bool, str]:
         """
-        根据文件类型提取文本内容
+        验证文件
         
-        支持格式:
-            - .txt: 直接读取文本内容
-            - .pdf: 使用pdfplumber库提取文本
-            - .docx: 使用python-docx库提取文本
-            - .jpg/.jpeg/.png/.bmp: 使用OCR提取文本
+        Args:
+            filename: 文件名
+            file_size: 文件大小
+            
+        Returns:
+            (是否有效, 错误信息)
         """
-        file_ext = file_path.rsplit('.', 1)[1].lower()
+        # 检查文件扩展名
+        ext = filename.rsplit('.', 1)[1].lower() if '.' in filename else ''
+        if ext not in settings.ALLOWED_EXTENSIONS:
+            return False, f"不支持的文件格式: {ext}"
+        
+        # 检查文件大小
+        if file_size > settings.MAX_FILE_SIZE:
+            max_mb = settings.MAX_FILE_SIZE / (1024 * 1024)
+            return False, f"文件大小超过限制: {max_mb}MB"
+        
+        return True, ""
+    
+    @staticmethod
+    def generate_filename(student_id: str, original_filename: str) -> str:
+        """
+        生成安全的文件名
+        
+        Args:
+            student_id: 学号
+            original_filename: 原始文件名
+            
+        Returns:
+            新文件名
+        """
+        timestamp = int(time.time())
+        ext = original_filename.rsplit('.', 1)[1].lower() if '.' in original_filename else 'txt'
+        return f"{student_id}_{timestamp}.{ext}"
+    
+    @staticmethod
+    async def save_file(file_content: bytes, filename: str) -> str:
+        """
+        保存文件
+        
+        Args:
+            file_content: 文件内容
+            filename: 文件名
+            
+        Returns:
+            文件路径
+        """
+        # 确保上传目录存在
+        upload_dir = Path(settings.UPLOAD_FOLDER)
+        upload_dir.mkdir(parents=True, exist_ok=True)
+        
+        # 保存文件
+        file_path = upload_dir / filename
+        with open(file_path, 'wb') as f:
+            f.write(file_content)
+        
+        return str(file_path)
+    
+    @staticmethod
+    async def extract_text(file_path: str) -> str:
+        """
+        从文件中提取文本
+        
+        Args:
+            file_path: 文件路径
+            
+        Returns:
+            提取的文本
+        """
+        ext = file_path.rsplit('.', 1)[1].lower() if '.' in file_path else ''
         
         try:
-            if file_ext == 'txt':
-                return FileService._extract_from_txt(file_path)
-            elif file_ext == 'pdf':
-                return FileService._extract_from_pdf(file_path)
-            elif file_ext == 'docx':
-                return FileService._extract_from_docx(file_path)
-            elif file_ext in ['jpg', 'jpeg', 'png', 'bmp']:
-                return FileService._extract_from_image(file_path)
+            if ext == 'pdf':
+                return await FileService._extract_from_pdf(file_path)
+            elif ext == 'docx':
+                return await FileService._extract_from_docx(file_path)
+            elif ext == 'txt':
+                return await FileService._extract_from_txt(file_path)
+            elif ext in ['png', 'jpg', 'jpeg']:
+                return await FileService._extract_from_image(file_path)
             else:
-                print(f"不支持的文件类型: {file_ext}")
                 return ""
-                
         except Exception as e:
-            print(f"提取文本时出错: {str(e)}")
+            logger.error(f"提取文本失败: {e}")
             return ""
     
     @staticmethod
-    def _extract_from_txt(file_path):
-        """从txt文件提取文本"""
-        try:
-            with open(file_path, 'r', encoding='utf-8') as f:
-                return f.read()
-        except UnicodeDecodeError:
-            with open(file_path, 'r', encoding='gbk') as f:
-                return f.read()
-    
-    @staticmethod
-    def _extract_from_pdf(file_path):
-        """从PDF文件提取文本"""
+    async def _extract_from_pdf(file_path: str) -> str:
+        """从 PDF 提取文本"""
+        import pdfplumber
+        
         text = ""
         with pdfplumber.open(file_path) as pdf:
             for page in pdf.pages:
@@ -86,26 +117,34 @@ class FileService:
         return text.strip()
     
     @staticmethod
-    def _extract_from_docx(file_path):
-        """从Word文件提取文本"""
+    async def _extract_from_docx(file_path: str) -> str:
+        """从 Word 提取文本"""
+        from docx import Document
+        
         doc = Document(file_path)
-        text = []
-        for para in doc.paragraphs:
-            if para.text.strip():
-                text.append(para.text)
-        return "\n".join(text)
+        text = "\n".join([paragraph.text for paragraph in doc.paragraphs])
+        return text.strip()
     
     @staticmethod
-    def _extract_from_image(file_path):
-        """从图片文件提取文本（OCR）"""
-        if not OCR_AVAILABLE:
-            print("OCR库未安装，无法解析图片文件")
-            return ""
-        
+    async def _extract_from_txt(file_path: str) -> str:
+        """从 TXT 提取文本"""
+        with open(file_path, 'r', encoding='utf-8', errors='ignore') as f:
+            return f.read().strip()
+    
+    @staticmethod
+    async def _extract_from_image(file_path: str) -> str:
+        """从图片提取文本（OCR）"""
         try:
+            from PIL import Image
+            import pytesseract
+            
             image = Image.open(file_path)
             text = pytesseract.image_to_string(image, lang='chi_sim+eng')
             return text.strip()
         except Exception as e:
-            print(f"OCR识别图片时出错: {str(e)}")
+            logger.error(f"OCR 识别失败: {e}")
             return ""
+
+
+# 创建全局文件服务实例
+file_service = FileService()

@@ -236,6 +236,7 @@ def upload_file():
                     'advantages': competitiveness_result.get('advantages', []),
                     'top_matching_jobs': competitiveness_result.get('top_matching_jobs', [])
                 },
+                'career_path_url': f'/api/career-path/{student_id}',  # 职业发展路径查询链接
                 'is_update': is_update
             }
         }), 200
