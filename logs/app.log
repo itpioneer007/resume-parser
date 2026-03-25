@@ -17,3 +17,9 @@
 2026-03-24 21:16:40.869 | INFO     | app.api.v1.students:list_students:46 - 【学生列表】返回 1 条记录, 总计 1 条
 2026-03-24 21:17:20.655 | INFO     | app.api.v1.students:delete_student:95 - 【删除学生】student_id=202408170107
 2026-03-24 21:17:20.831 | INFO     | app.api.v1.students:delete_student:108 - 【删除学生】成功: student_id=202408170107
+2026-03-25 16:08:24.652 | INFO     | main:lifespan:44 - 🚀 正在启动应用...
+2026-03-25 16:08:24.675 | INFO     | main:lifespan:46 - ✅ 数据库初始化完成
+2026-03-25 16:08:24.676 | INFO     | app.services.market_service:get_job_profiles:48 - 📖 正在读取岗位画像库...
+2026-03-25 16:08:24.855 | INFO     | app.services.market_service:get_job_profiles:52 - ✅ 成功读取 9431 个岗位数据
+2026-03-25 16:08:24.882 | INFO     | app.services.market_service:get_job_profiles:80 - ✅ 数据已缓存，共 9431 个岗位
+2026-03-25 16:08:24.884 | INFO     | main:lifespan:51 - ✅ 市场数据预加载完成
