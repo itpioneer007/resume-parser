@@ -38,7 +38,7 @@ class MarketService:
         if use_cache and MarketService._cache_loaded and MarketService._cached_jobs is not None:
             return MarketService._cached_jobs
         
-        job_profile_path = os.path.join(MarketService._get_project_root(), '岗位画像库.json')
+        job_profile_path = os.path.join(MarketService._get_project_root(), 'data', '岗位画像库.json')
         
         if not os.path.exists(job_profile_path):
             logger.warning(f"⚠️ 岗位画像库文件不存在: {job_profile_path}")

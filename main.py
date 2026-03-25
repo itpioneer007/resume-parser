@@ -1,5 +1,9 @@
 # main.py
 # FastAPI 应用入口
+from dotenv import load_dotenv
+
+#加载环境变量
+load_dotenv()
 
 import sys
 import os
@@ -15,6 +19,8 @@ from loguru import logger
 from config.settings import settings
 from app.models.database import init_db
 from app.api.v1 import api_router
+
+
 
 
 # 配置日志

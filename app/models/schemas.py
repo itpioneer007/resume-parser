@@ -27,6 +27,16 @@ class StudentCreate(StudentBase):
     pass
 
 
+class StudentManualCreate(BaseModel):
+    """手动填写学生简历请求（不通过文件上传）
+    
+    学生填写简历文本内容，系统自动调用AI分析并生成10维度评分
+    """
+    student_id: str = Field(..., description="学号（必填）", min_length=1, max_length=50)
+    name: str = Field(..., description="姓名（必填）", min_length=1, max_length=50)
+    resume_content: str = Field(..., description="简历内容（必填）", min_length=10, max_length=10000)
+
+
 class StudentScores(BaseModel):
     """学生能力评分"""
     专业技能: int = Field(default=50, ge=0, le=100)
